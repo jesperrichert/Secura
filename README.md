@@ -1,5 +1,8 @@
 # Overview
 
+> [!WARNING]
+> This is a Beta Version of Secura. Take a look at recode/kmp :)
+
 **Secura** is an opensource, free Authenticator App for Mobile and Desktop. Wrtten in rust with tauri and React.
 Supported Devices are: Windows, Linux (DEB, RPM, AppImage), Android
 
