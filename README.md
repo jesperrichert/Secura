@@ -1,36 +1,21 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
+# Overview
 
-* [/iosApp](./iosApp/iosApp) contains an iOS application. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+> [!WARNING]
+> This is the v1 of Secura. Currently, in Development
 
-* [/shared](./shared/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-    - [commonMain](./shared/src/commonMain/kotlin) is for code that’s common for all targets.
-    - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-      For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-      the [iosMain](./shared/src/iosMain/kotlin) folder would be the right place for such calls.
-      Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./shared/src/jvmMain/kotlin)
-      folder is the appropriate location.
+**Secura** is an opensource, free Authenticator App for Mobile and Desktop. Wrtten in rust with tauri and React.
+Supported Devices are: Windows, Linux (DEB, RPM, AppImage), Android
 
-### Running the apps
+# Features
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also use these commands and
-options:
+Secura is a simple and secure 2FA (Two-Factor Authentication) app. It allows you to:
 
-- Android app: `./gradlew :androidApp:assembleDebug`
-- Desktop app:
-    - Hot reload: `./gradlew :desktopApp:hotRun --auto`
-    - Standard run: `./gradlew :desktopApp:run`
-- iOS app: open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+- [x] Secure login and account encryption
+- [x] No Cloud Store required
+- [x] Export accounts to a file or as a QR code
+- [x] Add accounts using a name, icon, and QR code or manual input
+- [x] Enjoy a clean and user-friendly design
+- [x] Use the app on Android and Linux (Windows support is planned)
 
-### Running tests
-
-Use the run button in your IDE's editor gutter, or run tests using Gradle tasks:
-
-- Android tests: `./gradlew :shared:testAndroidHostTest`
-- Desktop tests: `./gradlew :shared:jvmTest`
-- iOS tests: `./gradlew :shared:iosSimulatorArm64Test`
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+# Bugs?
+Please create a issue on Github and/or write me an DM on Discord (@xyzjesper)! Especially when you find a security issue...
